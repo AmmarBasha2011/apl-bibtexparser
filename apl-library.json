@@ -1,0 +1,18 @@
+{
+  "name": "bibtexparser",
+  "version": "1.0.0",
+  "title": "مكتبة bibtexparser للغة APL",
+  "description": "ملفات BibTeX. كلمات عربية للغة APL تلف حزمة bibtexparser.",
+  "entry": "bibtexparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bibtexparser"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bibtexparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bibtexparser"
+}
